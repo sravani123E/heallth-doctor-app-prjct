@@ -1,0 +1,280 @@
+/* Navbar Styles */
+.navbar-container {
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 0.5rem 0;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.navbar-inner {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+.navbar-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2563eb;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin-right: 2rem;
+}
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+.navbar-links li {
+  display: inline-block;
+}
+.navbar-link {
+  color: #222;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  transition: background 0.18s, color 0.18s;
+}
+.navbar-link:hover,
+.navbar-links li.active .navbar-link {
+  background: #e6f0ff;
+  color: #2563eb;
+}
+.navbar-links li.active .navbar-link {
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.08);
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+/* Doctor List Styles */
+.doctor-list-container {
+  max-width: 800px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+.doctor-list-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;}
+.doctor-list-search {
+  border-radius: 6px;
+  font-size: 1rem;
+  text-align: center;
+}
+.doctor-list-search {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ccc;}
+.navbar-logo {
+  border-radius: 6px;
+  font-size: 1rem;
+}
+ 
+.doctor-list-grid {
+  }
+.doctor-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.doctor-card {
+  background: #fff;}
+.navbar-links li.active, .navbar-links li:hover {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 1rem;
+  display: flex;}
+.booked-list-container {
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;}
+.booked-list-title {
+}
+.doctor-card:hover {
+  background: #e6f0ff;
+}
+ 
+.booked-list-empty {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;}
+.booked-list-ul {
+  border: 2px solid #eee;
+}
+ 
+.booked-list-item {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+.doctor-card-specialization {
+  color: #666;
+  font-size: 0.98rem;
+}
+.doctor-card-status-available {
+  color: #16a34a;
+  font-weight: 500;
+}
+.doctor-card-status-unavailable {
+  color: #dc2626;
+  font-weight: 500;
+}
+.doctor-list-empty {
+  grid-column: span 2;
+  text-align: center;
+  color: #bbb;
+}
+
+/* Doctor Profile Styles */
+.doctor-profile-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+.doctor-profile-back {
+  margin-bottom: 1rem;
+  color: #2563eb;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 1rem;
+}
+.doctor-profile-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.doctor-profile-img {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #eee;
+  margin-bottom: 1rem;
+}
+.doctor-profile-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.doctor-profile-specialization {
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+.doctor-profile-status-available {
+  color: #16a34a;
+  font-weight: 500;
+}
+.doctor-profile-status-unavailable {
+  color: #dc2626;
+  font-weight: 500;
+}
+.doctor-profile-bio {
+  margin-top: 1rem;
+  color: #444;
+  text-align: center;
+}
+.doctor-profile-book-btn {
+  margin-top: 1.5rem;
+  padding: 0.5rem 1.5rem;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.doctor-profile-book-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Book Appointment Styles */
+.book-appointment-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+.book-appointment-back {
+  margin-bottom: 1rem;
+  color: #2563eb;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 1rem;
+}
+.book-appointment-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 2rem 1rem;
+}
+.book-appointment-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+.book-appointment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.book-appointment-input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.book-appointment-error {
+  color: #dc2626;
+  font-size: 0.95rem;
+}
+.book-appointment-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.book-appointment-btn:hover {
+  background: #1d4ed8;
+}
